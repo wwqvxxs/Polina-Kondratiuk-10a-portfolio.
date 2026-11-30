@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио веб-дизайнера</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --primary: #7C3AED;
+      --dark: #0F172A;
+      --light: #F8FAFC;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s;
+      padding: 20px;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <h2>Мое Портфолио</h2>
+      <div>Главная | Проекты | Контакты</div>
+    </nav>
+
+    <main class="portfolio-grid">
+      <div class="card">
+        <h3>Проект 1</h3>
+        <p>Описание первого проекта.</p>
+      </div>
+      <div class="card">
+        <h3>Проект 2</h3>
+        <p>Описание второго проекта.</p>
+      </div>
+      <div class="card">
+        <h3>Проект 3</h3>
+        <p>Описание третьего проекта.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
